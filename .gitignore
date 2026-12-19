@@ -1,0 +1,27 @@
+# 备份与临时文件
+*.bak
+*.bak-*
+*.orig
+*.tmp
+*~
+
+# 编辑器 / 系统生成
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WorkBuddy 会话与应用卡片（非发布内容）
+*.genie
+
+# 敏感凭据：绝不上传（GitHub token / API key 等）
+*api.txt
+*api*.txt
+*token*.txt
+*密钥*.txt
+github寻叶上传控制api.txt
+
+# 明确不发布（本地保留，不入库）
+publish.sh
+design/卡背设计方案_茶韵.md
+design/卡背方案_茶韵_预览.png
+design/卡背方案_茶韵_预览.miora
